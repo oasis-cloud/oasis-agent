@@ -25,6 +25,7 @@ class LLM:
         body = {
             "model": self.model,
             "messages": messages,
+            "think": self.think,
         }
         if tools:
             body["tools"] = tools
